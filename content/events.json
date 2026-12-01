@@ -849,5 +849,12 @@
     "startDate": "2027-12-11",
     "location": "Vaduz, Schlösslekeller",
     "note": "reserviert"
+  },
+  {
+    "id": "b765a5d4-3cc7-4b4d-a661-82d8e4ad40d7",
+    "title": "Zwischen den Regentropfen",
+    "startDate": "2028-01-14",
+    "endDate": "2028-01-15",
+    "location": "reserviert"
   }
 ]
