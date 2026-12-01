@@ -856,5 +856,12 @@
     "startDate": "2028-01-14",
     "endDate": "2028-01-15",
     "location": "reserviert"
+  },
+  {
+    "id": "34112ea5-cdda-4df8-8f2b-df2fa16cf013",
+    "title": "Reserviert Zwischen den Regentropfen",
+    "startDate": "2028-01-22",
+    "endDate": "2028-01-23",
+    "location": "reserviert"
   }
 ]
